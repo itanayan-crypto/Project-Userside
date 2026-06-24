@@ -1,0 +1,115 @@
+.offer-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+  transition: 0.4s;
+  cursor: pointer;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  animation: fadeUp 0.8s ease both;
+}
+
+.offer-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.2);
+}
+
+.offer-card::before {
+  content: '';
+  position: absolute;
+  top: -120%;
+  left: -40%;
+  width: 70%;
+  height: 300%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: rotate(25deg);
+  transition: 0.8s;
+}
+
+.offer-card:hover::before {
+  left: 140%;
+}
+
+.offer-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+  margin-bottom: 18px;
+  transition: 0.4s;
+}
+
+.offer-card:hover .offer-img {
+  transform: scale(1.05);
+}
+
+.offer-card h3 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.offer-card p {
+  font-size: 16px;
+  margin-bottom: 18px;
+}
+
+.offer-card button {
+  font-weight: 600;
+  padding: 10px 25px;
+  animation: pulse 2s infinite;
+}
+
+.offer-card.yellow {
+  background: linear-gradient(135deg, #fff4b8, #ffd54f);
+}
+
+.offer-card.green {
+  background: linear-gradient(135deg, #d8ffd8, #81c784);
+}
+
+.offer-card.orange {
+  background: linear-gradient(135deg, #ffe0b2, #ff9800);
+}
+
+.offer-card.blue {
+  background: linear-gradient(135deg, #dbeafe, #64b5f6);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 768px) {
+  .offer-card {
+    padding: 25px;
+  }
+
+  .offer-img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .offer-card h3 {
+    font-size: 22px;
+  }
+}

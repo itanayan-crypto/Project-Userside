@@ -1,0 +1,126 @@
+.services-grid {
+  display: flex;
+  gap: 24px;
+  padding: 10px 0 0 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.services-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  align-items: stretch;
+  min-height: 420px;
+  min-width: 1160px;
+  max-width: 1160px;
+  flex: 0 0 1160px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #d5e8ef;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  scroll-snap-align: start;
+  border: 1px solid rgba(255, 107, 0, 0.06);
+  background: linear-gradient(180deg, #ffffff, #fffaf6);
+}
+
+.restaurant-card.service-card .card-img-top {
+  width: 38%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 24px 0 0 24px;
+  flex-shrink: 0;
+}
+
+.service-card .card-body {
+  flex: 1;
+  min-width: 0;
+  padding: 36px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.service-card .card-body > div {
+  flex: 1;
+}
+
+.service-card .order-btn {
+  background: #38bdf8;
+  border: none;
+  width: 180px;
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+.service-card h5 {
+  color: #0f172a;
+}
+
+.service-card .category,
+.service-card .service-desc,
+.service-card .service-features {
+  color: #334155;
+}
+
+.service-card .service-desc {
+  margin: 14px 0 18px;
+  line-height: 1.7;
+}
+
+.service-features {
+  margin: 0 0 18px;
+  padding-left: 24px;
+  list-style: disc inside;
+}
+
+.service-features li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 1200px) {
+  .service-card {
+    min-width: 700px;
+    max-width: 700px;
+    flex: 0 0 700px;
+  }
+
+  .restaurant-card.service-card .card-img-top {
+    width: 38%;
+  }
+}
+
+@media (max-width: 992px) {
+  .service-card {
+    flex-direction: column;
+    min-height: auto;
+    width: auto;
+    max-width: none;
+    flex: 1 0 auto;
+  }
+
+  .restaurant-card.service-card .card-img-top {
+    width: 100%;
+    border-radius: 24px 24px 0 0;
+  }
+
+  .service-card .card-body {
+    padding: 22px;
+  }
+}

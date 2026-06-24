@@ -1,0 +1,117 @@
+.footer {
+  background: #111827;
+  color: #fff;
+  padding: 40px 0 15px;
+  opacity: 0;
+  transform: translateY(80px);
+  transition: all 0.8s ease;
+}
+
+.footer.footer-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer-logo {
+  color: #ff7a00;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.footer-text {
+  color: #d1d5db;
+  line-height: 1.6;
+}
+
+.footer h4 {
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a {
+  color: #d1d5db;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer ul li a:hover {
+  color: #ff7a00;
+  padding-left: 8px;
+}
+
+.footer p {
+  color: #d1d5db;
+  margin-bottom: 10px;
+}
+
+.footer i {
+  color: #ff7a00;
+  margin-right: 8px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  transition: 0.4s;
+}
+
+.social-icons a.facebook {
+  background: #1877f2;
+}
+
+.social-icons a.instagram {
+  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+}
+
+.social-icons a.whatsapp {
+  background: #25d366;
+}
+
+.social-icons a:hover {
+  transform: translateY(-8px) rotate(360deg);
+  box-shadow: 0 10px 25px rgba(255, 255, 255, 0.2);
+}
+
+.footer hr {
+  border-color: #374151;
+  margin: 20px 0;
+}
+
+.footer .copyright {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+    padding: 30px 0 15px;
+  }
+
+  .social-icons {
+    justify-content: center;
+    gap: 10px;
+  }
+}

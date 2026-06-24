@@ -1,0 +1,123 @@
+#foodCarousel {
+  position: relative;
+  margin: 20px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+#foodCarousel .carousel-inner {
+  position: relative;
+  height: 400px;
+}
+
+#foodCarousel .carousel-item {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  pointer-events: none;
+}
+
+#foodCarousel .carousel-item.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#foodCarousel .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: brightness(70%);
+}
+
+.carousel-caption {
+  bottom: 18%;
+  animation: fadeUp 1s ease;
+}
+
+.carousel-caption h1 {
+  font-size: 45px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.carousel-caption p {
+  font-size: 18px;
+  color: #fff;
+  margin: 10px 0 20px;
+}
+
+.carousel-caption .btn {
+  padding: 10px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  z-index: 2;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+.carousel-indicators {
+  z-index: 2;
+}
+
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 5px;
+}
+
+.carousel-indicators .active {
+  background: #ff9800;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  #foodCarousel {
+    margin: 10px;
+  }
+
+  #foodCarousel .carousel-inner {
+    height: 220px;
+  }
+
+  .carousel-caption {
+    bottom: 10%;
+  }
+
+  .carousel-caption h1 {
+    font-size: 28px;
+  }
+
+  .carousel-caption p {
+    font-size: 14px;
+  }
+
+  .carousel-caption .btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}

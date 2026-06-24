@@ -1,0 +1,55 @@
+// Popular restaurants shown on the home page grid.
+const restaurants = [
+  {
+    id: 'pizza-house',
+    name: 'Pizza House',
+    image: 'https://i.pinimg.com/736x/df/11/13/df11137f7ea78702571c15bccc691eb6.jpg',
+    offer: '50% OFF',
+    time: '30 min',
+    category: 'Pizza • Italian • Fast Food',
+    price: '₹250 for two',
+    rating: 4.8,
+  },
+  {
+    id: 'burger-point',
+    name: 'Burger Point',
+    image: 'https://i.pinimg.com/1200x/71/f8/dd/71f8dd52a02a233c46f1ab4d88d22f7a.jpg',
+    offer: '40% OFF',
+    time: '25 min',
+    category: 'Burgers • American',
+    price: '₹180 for two',
+    rating: 4.6,
+  },
+  {
+    id: 'biryani-king',
+    name: 'Biryani King',
+    image: 'https://i.pinimg.com/1200x/af/08/ae/af08ae013ac4fa6747ce2aca276083b8.jpg',
+    offer: '30% OFF',
+    time: '20 min',
+    category: 'Biryani • Mughlai',
+    price: '₹300 for two',
+    rating: 4.9,
+  },
+  {
+    id: 'wow-momos',
+    name: 'Wow Momos',
+    image: 'https://i.pinimg.com/736x/01/d3/27/01d327357d68a25aef18b27fc2ebe0e0.jpg',
+    offer: '20% OFF',
+    time: '35 min',
+    category: 'Momos • Chinese',
+    price: '₹220 for two',
+    rating: 4.5,
+  },
+  {
+    id: 'food-cafe',
+    name: 'Food Cafe',
+    image: 'https://i.pinimg.com/736x/0b/47/ab/0b47abb21bef430857f668953dd6ca6f.jpg',
+    offer: '15% OFF',
+    time: '28 min',
+    category: 'Cafe • Continental',
+    price: '₹260 for two',
+    rating: 4.7,
+  },
+];
+
+export default restaurants;
